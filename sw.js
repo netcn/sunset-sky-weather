@@ -24,7 +24,7 @@ const CORE = [
   "/assets/vendor/leaflet/leaflet.js?v=1.9.4",
   "/assets/icon-192.png",
   "/assets/icon-512.png",
-  "/shell/shell.js?v=20261119c5"
+  "/shell/shell.js?v=20261207f1"
 ];
 
 self.addEventListener("install", (event) => {
