@@ -19,12 +19,8 @@ with any static server. Live weather requests are made by the browser.
 
 ## License
 
-- Content (city guides, event pages, text): CC BY 4.0.
-- Code (HTML/CSS/JS): MIT.
+- Content (city guides, event pages, text) and code (HTML/CSS/JS): CC BY 4.0.
 
 Commercial use, modification and redistribution are allowed with credit to
 **netcn.org**, a link to <https://netcn.org/> and the CC BY 4.0 license. See
 `LICENSING.md`.
-
-Open-source entry point:
-<https://github.com/netcn/open-web-tools-templates>
