@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-nc-lang="zh">
+<head>
+<meta charset="UTF-8">
+<script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="nc-site" content="sky">
+<title data-zh="观星指南 · 新手入门 · 火烧云" data-en="Stargazing guide · For beginners · Sky Watch">观星指南 · 新手入门 · 火烧云</title>
+<meta name="description" content="第一次看星星从哪里开始：为什么有晚霞、Bortle 是什么、怎么看银河、月相影响、观测窗口与避光技巧。" data-zh="第一次看星星从哪里开始：为什么有晚霞、Bortle 是什么、怎么看银河、月相影响、观测窗口与避光技巧。" data-en="Where to start stargazing: why sunsets glow, what the Bortle scale is, how to see the Milky Way, how the Moon affects observing, windows and light-avoidance tips.">
+<meta property="og:title" content="观星指南 · 新手入门 · 火烧云">
+<meta property="og:description" content="第一次看星星从哪里开始：为什么有晚霞、Bortle 是什么、怎么看银河、月相影响、观测窗口与避光技巧。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sky.netcn.org/guide/">
+<meta property="og:site_name" content="火烧云">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://sky.netcn.org/assets/og-share-square.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="火烧云：观星指南 · 新手入门">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="观星指南 · 新手入门 · 火烧云">
+<meta name="twitter:description" content="第一次看星星从哪里开始：为什么有晚霞、Bortle 是什么、怎么看银河、月相影响、观测窗口与避光技巧。">
+<meta name="twitter:image" content="https://sky.netcn.org/assets/og-share-square.jpg">
+<meta name="twitter:image:alt" content="火烧云：观星指南 · 新手入门">
+<meta name="theme-color" content="#1e3a5f">
+<link rel="canonical" href="https://sky.netcn.org/guide/">
+<link rel="alternate" hreflang="zh-CN" href="https://sky.netcn.org/guide/">
+<link rel="alternate" hreflang="en" href="https://sky.netcn.org/guide/">
+<link rel="alternate" hreflang="x-default" href="https://sky.netcn.org/guide/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="/assets/icon-512.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/assets/css/sky.css?v=20">
+<link rel="stylesheet" href="/assets/css/events.css?v=6">
+<link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+<link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+<script src="/shell/shell.js?v=20261218a2"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"观星指南 · 新手入门","url":"https://sky.netcn.org/guide/","isPartOf":{"@type":"WebSite","name":"火烧云","url":"https://sky.netcn.org/"}}</script>
+</head>
+<body>
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" aria-label="netcn 站点导航">
+  <a class="nc-brand" href="/" aria-label="返回首页"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt">火烧云</span></a>
+  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="https://tools.netcn.org/" data-nc-to="tools">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+  <div class="nc-tools">
+    <button class="nc-tool" id="ncTheme" type="button" aria-label="切换明暗">☾</button>
+    <button class="nc-tool" id="ncLang" type="button" aria-label="切换语言">EN</button>
+  </div>
+</nav>
+<nav class="nc-subnav" aria-label="观测分类"><div class="nc-subnav-inner"><a href="/" data-zh="今晚" data-en="Tonight">今晚</a><a href="/city/" data-zh="城市" data-en="Cities">城市</a><a href="/events/" data-zh="天象日历" data-en="Sky calendar">天象日历</a><a href="/guide/" aria-current="page" data-zh="观星指南" data-en="Stargazing guide">观星指南</a><a href="/photo/" data-zh="摄影参数" data-en="Photo settings">摄影参数</a><a href="/light-pollution/" data-zh="光污染地图" data-en="Light pollution map">光污染地图</a><a href="/aurora/" data-zh="极光观测" data-en="Aurora watching">极光观测</a><a href="/moon/" data-zh="月相" data-en="Moon phase">月相</a><a href="/golden-hour/" data-zh="黄金时刻" data-en="Golden hour">黄金时刻</a></div></nav>
+<main id="main" class="sky-main">
+  <nav class="city-crumb" aria-label="面包屑"><a href="/" data-zh="火烧云" data-en="Sky Watch">火烧云</a><span>/</span><span data-zh="观星指南" data-en="Stargazing guide">观星指南</span></nav>
+  <section class="event-hero">
+    <div class="event-kicker"><span class="event-type" data-zh="观星指南" data-en="Stargazing guide">观星指南</span></div>
+    <h1 data-zh="第一次看星星，从哪里开始" data-en="Stargazing for beginners: where to start">第一次看星星，从哪里开始</h1>
+    <p class="event-lede" data-zh="不需要望远镜，不需要经验——只需要一个暗一点的夜晚、一片朝西或朝北的开阔地，和二十分钟让眼睛适应黑暗。" data-en="No telescope, no experience needed — just a darker night, an open spot facing west or north, and twenty minutes for your eyes to adapt.">不需要望远镜，不需要经验——只需要一个暗一点的夜晚、一片朝西或朝北的开阔地，和二十分钟让眼睛适应黑暗。</p>
+  </section>
+  <section class="event-panel">
+    <div class="event-panel-head"><h2 data-zh="为什么会有晚霞" data-en="Why sunsets glow">为什么会有晚霞</h2></div>
+    <p data-zh="日落前后，太阳在地平线以下低角度照射，蓝光被大气散射掉，剩下的红光橙光穿过大气到达你的眼睛——这就是晚霞。空气越通透（湿度低、尘埃少）、西向越无遮挡，晚霞越浓。" data-en="Around sunset the sun shines low from below the horizon; blue light scatters away and the remaining red and orange reaches your eyes — that is the glow. The clearer the air (low humidity, little dust) and the more open the west, the richer the sunset.">日落前后，太阳在地平线以下低角度照射，蓝光被大气散射掉，剩下的红光橙光穿过大气到达你的眼睛——这就是晚霞。空气越通透（湿度低、尘埃少）、西向越无遮挡，晚霞越浓。</p>
+  </section>
+  <section class="event-panel">
+    <div class="event-panel-head"><h2 data-zh="Bortle 等级是什么" data-en="What the Bortle scale is">Bortle 等级是什么</h2></div>
+    <p data-zh="Bortle 是从 1 到 9 的天空暗度等级：1 是完全暗夜（银河肉眼清晰），9 是市中心（天空发白只剩亮星）。城市通常 7-8，郊区 5-6，暗夜保护区 1-3。看银河至少要去 Bortle 4 以下的地方。" data-en="Bortle runs 1 to 9: 1 is pristine dark (Milky Way clearly visible), 9 is city center (glowing sky, a few bright stars). Cities are usually 7–8, suburbs 5–6, dark-sky reserves 1–3. For the Milky Way you need Bortle 4 or lower.">Bortle 是从 1 到 9 的天空暗度等级：1 是完全暗夜（银河肉眼清晰），9 是市中心（天空发白只剩亮星）。城市通常 7-8，郊区 5-6，暗夜保护区 1-3。看银河至少要去 Bortle 4 以下的地方。</p>
+  </section>
+  <section class="event-panel">
+    <div class="event-panel-head"><h2 data-zh="怎么看银河" data-en="How to see the Milky Way">怎么看银河</h2></div>
+    <p data-zh="三个条件：暗夜（Bortle ≤4）、无 Moon（新月前后）、夏季（6-8 月银河最亮，从天蝎座和人马座升起）。到了地方关掉手机屏幕、给眼睛 20 分钟适应黑暗，用肉眼就能看见一条淡淡的光带。" data-en="Three conditions: dark sky (Bortle ≤4), no Moon (around new moon), summer (June–August, when the Milky Way is brightest over Scorpius and Sagittarius). Once there, put the phone away, give your eyes 20 minutes, and you will see a faint band with the naked eye.">三个条件：暗夜（Bortle ≤4）、无 Moon（新月前后）、夏季（6-8 月银河最亮，从天蝎座和人马座升起）。到了地方关掉手机屏幕、给眼睛 20 分钟适应黑暗，用肉眼就能看见一条淡淡的光带。</p>
+  </section>
+  <section class="event-panel">
+    <div class="event-panel-head"><h2 data-zh="月相怎么影响观测" data-en="How the Moon affects observing">月相怎么影响观测</h2></div>
+    <p data-zh="满月最亮，会把天空照白、星星照淡——满月夜适合看月亮本身（环形山、月海），不适合看星星。新月前后是观星最佳窗口。上弦/下弦月半夜才落，前半夜受影响小。" data-en="The full Moon is brightest — it washes out the sky and dims stars. Full-Moon nights are for looking at the Moon itself (craters, maria), not stars. Around new moon is the best observing window. First/last quarter sets after midnight, so the early night is less affected.">满月最亮，会把天空照白、星星照淡——满月夜适合看月亮本身（环形山、月海），不适合看星星。新月前后是观星最佳窗口。上弦/下弦月半夜才落，前半夜受影响小。</p>
+  </section>
+  <section class="event-panel">
+    <div class="event-panel-head"><h2 data-zh="观测窗口怎么算" data-en="Calculating the observing window">观测窗口怎么算</h2></div>
+    <p data-zh="晚霞：日落前 10 分钟到日落后 25 分钟（本页首页与城市页都按当天日期实时计算）。观星：天文昏影终（太阳在地平线下 18°）后到天文晨光始前。本站用 astro.js 浏览器端计算，无需联网。" data-en="Sunset glow: 10 minutes before to 25 minutes after sunset (the home page and city pages compute this live). Stargazing: after astronomical twilight ends (sun 18° below horizon) until before astronomical twilight begins. This site computes with astro.js in the browser — no network needed.">晚霞：日落前 10 分钟到日落后 25 分钟（本页首页与城市页都按当天日期实时计算）。观星：天文昏影终（太阳在地平线下 18°）后到天文晨光始前。本站用 astro.js 浏览器端计算，无需联网。</p>
+  </section>
+  <section class="event-panel">
+    <div class="event-panel-head"><h2 data-zh="避光小技巧" data-en="Light-avoidance tips">避光小技巧</h2></div>
+    <p data-zh="① 用红光手电（或手机开红光模式），保护暗适应；② 背对城市灯光，面朝开阔地；③ 远离路灯与车灯，找建筑物阴影处；④ 冬季比夏季好（夜长、空气通透）；⑤ 雨后再走（尘埃被洗掉，天空最透）。" data-en="① Use a red torch (or red mode on your phone) to protect dark adaptation; ② face away from city lights toward open ground; ③ keep clear of streetlights and car headlights, use building shadows; ④ winter beats summer (longer nights, clearer air); ⑤ go after rain (dust washed out, clearest sky).">① 用红光手电（或手机开红光模式），保护暗适应；② 背对城市灯光，面朝开阔地；③ 远离路灯与车灯，找建筑物阴影处；④ 冬季比夏季好（夜长、空气通透）；⑤ 雨后再走（尘埃被洗掉，天空最透）。</p>
+  </section>
+  <section class="event-panel">
+    <div class="event-panel-head"><h2 data-zh="常见错误：第一次观星最容易踩的坑" data-en="Common mistakes: what beginners get wrong">常见错误：第一次观星最容易踩的坑</h2></div>
+    <p data-zh="① 用白光手电照星图：一照就毁掉暗适应，请用红光手电；② 一到户外就低头看手机：屏幕亮光照不亮天空，只会让眼睛前功尽弃；③ 只等 5 分钟就说看不到星星：暗适应需要 20 分钟以上，前 10 分钟眼睛还在「重启」；④ 满月夜去追银河：月光会淹没银河，满月夜适合看月亮本身；⑤ 盯着星座看：想看暗淡天体请用余光扫视（视线偏离目标一点），灵敏度更高。" data-en="① A white torch ruins dark adaptation in seconds — use red light; ② scrolling your phone outdoors: a bright screen lights nothing but your own eyes; ③ giving up after five minutes: adaptation takes 20+ minutes; ④ chasing the Milky Way on a full-Moon night: moonlight drowns it — full-Moon nights are for the Moon itself; ⑤ staring straight at a faint object: use averted vision (look slightly beside it) to see more.">① 用白光手电照星图：一照就毁掉暗适应，请用红光手电；② 一到户外就低头看手机：屏幕亮光照不亮天空，只会让眼睛前功尽弃；③ 只等 5 分钟就说看不到星星：暗适应需要 20 分钟以上，前 10 分钟眼睛还在「重启」；④ 满月夜去追银河：月光会淹没银河，满月夜适合看月亮本身；⑤ 盯着星座看：想看暗淡天体请用余光扫视（视线偏离目标一点），灵敏度更高。</p>
+  </section>
+  <section class="event-panel">
+    <div class="event-panel-head"><h2 data-zh="不同季节看什么" data-en="What to watch in each season">不同季节看什么</h2></div>
+    <div class="event-local-grid">
+      <div class="event-local-cell"><span data-zh="春季" data-en="Spring">春季</span><b data-zh="北斗七星与星系" data-en="Big Dipper and galaxies">北斗七星与星系</b><em data-zh="春季大三角，猎户座西移；北斗斗柄指向的方向找牧夫座大角星" data-en="The Spring Triangle; Orion shifts west — follow the Dipper's handle to Arcturus">北斗斗柄指向的方向找牧夫座大角星</em></div>
+      <div class="event-local-cell"><span data-zh="夏季" data-en="Summer">夏季</span><b data-zh="银河与天蝎座" data-en="Milky Way and Scorpius">银河与天蝎座</b><em data-zh="天琴/天鹰/天鹅三星夏夜三角形，天蝎座升起处即银河最亮部分" data-en="The Summer Triangle; Scorpius rises where the Milky Way is brightest">天蝎座升起处即银河最亮部分</em></div>
+      <div class="event-local-cell"><span data-zh="秋季" data-en="Autumn">秋季</span><b data-zh="仙女座星系与飞马座" data-en="Andromeda and Pegasus">仙女座星系与飞马座</b><em data-zh="秋季四边形（飞马座）找仙女座，肉眼可见 M31 星系" data-en="Use the Great Square of Pegasus to find the naked-eye Andromeda Galaxy (M31)">肉眼可见 M31 星系</em></div>
+      <div class="event-local-cell"><span data-zh="冬季" data-en="Winter">冬季</span><b data-zh="猎户座与大犬" data-en="Orion and Sirius">猎户座与大犬</b><em data-zh="猎户腰带三星，天狼星最亮恒星；冬季银河较暗，看亮星为主" data-en="Orion's Belt and Sirius, the brightest star; the winter Milky Way is faint — enjoy bright stars">天狼星最亮恒星</em></div>
+    </div>
+    <p class="event-source" data-zh="季节指北半球中纬度；同一夜不同时刻星座位置也会移动，可配合本站首页与城市页查看当夜可见天体。" data-en="Seasons refer to the northern temperate zone; constellations also drift through the night — check the home and city pages for what is up tonight.">季节指北半球中纬度；同一夜不同时刻星座位置也会移动，可配合本站首页与城市页查看当夜可见天体。</p>
+  </section>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft">软件库</a><a href="https://tools.netcn.org/" data-nc-to="tools">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game">玩游戏</a></nav>
+  <span class="nc-foot-note">内容 CC BY 4.0 · 代码 MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a>
+</footer>
+<script>if('serviceWorker' in navigator)window.addEventListener('load',() => navigator.serviceWorker.register('/sw.js').catch(() => void 0))</script>
+</body>
+</html>

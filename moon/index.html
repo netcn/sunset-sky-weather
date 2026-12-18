@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-nc-lang="zh">
+<head>
+<meta charset="UTF-8">
+<script id="ncn-theme-boot">(function(){try{var d=document.documentElement,t="";var m=(document.cookie||"").match(/(?:^|; )ncn_theme=(dark|light)/g);if(m&&m.length){t=m[m.length-1].split("=")[1]||""}if(t!=="dark"&&t!=="light"){try{t=localStorage.getItem("theme")||""}catch(e){}}if(t!=="dark"&&t!=="light"){t=(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)?"dark":"light"}d.setAttribute("data-theme",t);if(t==="dark"){d.classList.add("dark")}else{d.classList.remove("dark")}}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="nc-site" content="sky">
+<title data-zh="月相 · 月出月落与月龄 · 火烧云" data-en="Moon phase, moonrise and moon age · Sky Watch">月相 · 月出月落与月龄 · 火烧云</title>
+<meta name="description" content="今晚的月亮是什么相？月龄、照亮比例、月出月落时刻，用天文算法在浏览器里算给你看。" data-zh="今晚的月亮是什么相？月龄、照亮比例、月出月落时刻，用天文算法在浏览器里算给你看。" data-en="What phase is the Moon tonight? Moon age, illumination and moonrise/moonset computed in your browser.">
+<meta property="og:title" content="月相 · 火烧云">
+<meta property="og:description" content="今晚的月亮是什么相？月龄、照亮比例、月出月落时刻。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sky.netcn.org/moon/">
+<meta property="og:site_name" content="火烧云">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://sky.netcn.org/assets/og-share-square.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="火烧云：月相">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="月相 · 火烧云">
+<meta name="twitter:description" content="今晚的月亮是什么相？月龄、照亮比例、月出月落时刻。">
+<meta name="twitter:image" content="https://sky.netcn.org/assets/og-share-square.jpg">
+<meta name="twitter:image:alt" content="火烧云：月相">
+<meta name="theme-color" content="#0f172a">
+<link rel="canonical" href="https://sky.netcn.org/moon/">
+<link rel="alternate" hreflang="zh-CN" href="https://sky.netcn.org/moon/">
+<link rel="alternate" hreflang="en" href="https://sky.netcn.org/moon/">
+<link rel="alternate" hreflang="x-default" href="https://sky.netcn.org/moon/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="/assets/icon-512.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/assets/css/sky.css?v=20">
+<link rel="stylesheet" href="/assets/css/events.css?v=6">
+<link rel="stylesheet" href="/shell/netcn-shell.css?v=20261218a2">
+<link rel="stylesheet" href="/shell/netcn-ui.css?v=20261218a2">
+<script src="/shell/shell.js?v=20261218a2"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"月相","url":"https://sky.netcn.org/moon/","isPartOf":{"@type":"WebSite","name":"火烧云","url":"https://sky.netcn.org/"}}</script>
+</head>
+<body>
+<a class="nc-skip" href="#main" data-zh="跳到主要内容" data-en="Skip to content">跳到主要内容</a>
+<nav class="nc-shell" aria-label="netcn 站点导航">
+  <a class="nc-brand" href="/" aria-label="火烧云首页"><span class="nc-mk" aria-hidden="true"></span><span class="nc-brand-txt" data-zh="火烧云" data-en="Sky Watch">火烧云</span></a>
+  <nav class="nc-sw" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav" data-zh="导航" data-en="导航">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask" data-zh="科学问答" data-en="科学问答">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz" data-zh="头脑体操" data-en="头脑体操">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft" data-zh="软件库" data-en="软件库">软件库</a><a href="https://tools.netcn.org/" data-nc-to="tools" data-zh="工具箱" data-en="工具箱">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res" data-zh="素材库" data-en="素材库">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky" aria-current="page" data-zh="火烧云" data-en="火烧云">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game" data-zh="玩游戏" data-en="玩游戏">玩游戏</a></nav>
+  <div class="nc-tools"><button class="nc-tool" id="ncTheme" type="button" aria-label="切换明暗">☾</button><button class="nc-tool" id="ncLang" type="button" aria-label="切换语言">EN</button></div>
+</nav>
+<nav class="nc-subnav" aria-label="观测分类"><div class="nc-subnav-inner"><a href="/" data-zh="今晚" data-en="Tonight">今晚</a><a href="/city/" data-zh="城市" data-en="Cities">城市</a><a href="/events/" data-zh="天象日历" data-en="Sky calendar">天象日历</a><a href="/guide/" data-zh="观星指南" data-en="Stargazing guide">观星指南</a><a href="/photo/" data-zh="摄影参数" data-en="Photo settings">摄影参数</a><a href="/light-pollution/" data-zh="光污染地图" data-en="Light pollution map">光污染地图</a><a href="/aurora/" data-zh="极光观测" data-en="Aurora watching">极光观测</a><a href="/moon/" aria-current="page" data-zh="月相" data-en="Moon phase">月相</a><a href="/golden-hour/" data-zh="黄金时刻" data-en="Golden hour">黄金时刻</a></div></nav>
+<main id="main" class="sky-main events-main">
+  <nav class="city-crumb" aria-label="面包屑"><a href="/" data-zh="火烧云" data-en="Sky Watch">火烧云</a><span>/</span><span data-zh="月相" data-en="Moon phase">月相</span></nav>
+  <section class="event-hero">
+    <div class="event-kicker"><span class="event-type" data-zh="月相" data-en="Moon phase">月相</span><span id="moonDate">—</span></div>
+    <h1 data-zh="今晚的月亮" data-en="Tonight's Moon">今晚的月亮</h1>
+    <p class="event-lede" data-zh="月相、月龄、照亮比例与月出月落，全部用天文算法在你的浏览器里实时计算，不依赖服务器。" data-en="Phase, age, illumination and moonrise/set, computed live in your browser with astronomy algorithms.">月相、月龄、照亮比例与月出月落，全部用天文算法在你的浏览器里实时计算，不依赖服务器。</p>
+  </section>
+  <section class="event-facts" aria-label="月相关键数据">
+    <div class="event-fact"><span data-zh="月相" data-en="Phase">月相</span><b id="moonPhase">—</b><em data-zh="当前盈亏状态" data-en="Current waxing/waning state">当前盈亏状态</em></div>
+    <div class="event-fact"><span data-zh="照亮比例" data-en="Illumination">照亮比例</span><b id="moonIllum">—</b><em data-zh="月亮被照亮的面积比例" data-en="Fraction of the disk lit">月亮被照亮的面积比例</em></div>
+    <div class="event-fact"><span data-zh="月龄" data-en="Moon age">月龄</span><b id="moonAge">—</b><em data-zh="距离新月的天数（0–29.5）" data-en="Days since new moon (0–29.5)">距离新月的天数（0–29.5）</em></div>
+    <div class="event-fact"><span data-zh="月出 / 月落" data-en="Moonrise / set">月出 / 月落</span><b id="moonTimes">—</b><em data-zh="按所选城市计算" data-en="For the selected city">按所选城市计算</em></div>
+  </section>
+  <section class="event-panel" aria-labelledby="moonCityTitle">
+    <div class="event-panel-head">
+      <div><h2 id="moonCityTitle" data-zh="选城市看本地月相" data-en="Pick a city for local moon data">选城市看本地月相</h2>
+      <p class="event-panel-sub" data-zh="月出月落随经纬度变化；月相本身全球一致。" data-en="Moonrise/set vary by coordinates; the phase itself is global.">月出月落随经纬度变化；月相本身全球一致。</p></div>
+      <select class="event-city-select" id="moonCity" aria-label="选择城市"></select>
+    </div>
+    <p class="event-local-note" id="moonNote"></p>
+  </section>
+  <section class="event-panel">
+    <h2 data-zh="月相怎么读" data-en="How to read phases">月相怎么读</h2>
+    <div class="event-local-grid">
+      <div class="event-local-cell"><span data-zh="新月" data-en="New moon">新月</span><b data-zh="初一前后，看不见" data-en="Around day 0, invisible">初一前后，看不见</b><em data-zh="月亮在太阳同侧，最暗" data-en="Moon near the Sun, darkest">月亮在太阳同侧，最暗</em></div>
+      <div class="event-local-cell"><span data-zh="上弦月" data-en="First quarter">上弦月</span><b data-zh="初七初八，半圆" data-en="Day 7–8, half lit">初七初八，半圆</b><em data-zh="上半夜可见，西半天空" data-en="Visible in the first half of the night">上半夜可见，西半天空</em></div>
+      <div class="event-local-cell"><span data-zh="满月" data-en="Full moon">满月</span><b data-zh="十五十六，最亮" data-en="Day 15–16, brightest">十五十六，最亮</b><em data-zh="整夜可见，日落升起" data-en="Up all night, rises at sunset">整夜可见，日落升起</em></div>
+      <div class="event-local-cell"><span data-zh="下弦月" data-en="Last quarter">下弦月</span><b data-zh="廿二廿三，半圆" data-en="Day 22–23, half lit">廿二廿三，半圆</b><em data-zh="下半夜可见，东半天空" data-en="Visible after midnight">下半夜可见，东半天空</em></div>
+    </div>
+    <p class="event-source" data-zh="月相算法：简化月球运动模型（astro.js），精度足够日常观测参考；月出月落按当地地平线计算。" data-en="Moon phase: simplified lunar motion model (astro.js), accurate enough for casual observing; moonrise/set use the local horizon.">月相算法：简化月球运动模型（astro.js），精度足够日常观测参考；月出月落按当地地平线计算。</p>
+  </section>
+  <section class="event-panel">
+    <div class="event-panel-head"><h2 data-zh="各月相适合看什么" data-en="What each phase is best for">各月相适合看什么</h2></div>
+    <div class="event-local-grid">
+      <div class="event-local-cell"><span data-zh="新月前后" data-en="Around new moon">新月前后</span><b data-zh="深空天体与银河" data-en="Deep sky and Milky Way">深空天体与银河</b><em data-zh="整夜最暗，看星云、星系、流星雨的最佳窗口" data-en="The darkest nights — best for nebulae, galaxies and meteor showers">最佳观测窗口</em></div>
+      <div class="event-local-cell"><span data-zh="上弦月" data-en="First quarter">上弦月</span><b data-zh="月面明暗交界" data-en="The terminator on the Moon">月面明暗交界</b><em data-zh="斜照的明暗线把环形山影子拉得最长，月面细节最立体" data-en="Low sun along the terminator stretches crater shadows to their longest">影子最长最立体</em></div>
+      <div class="event-local-cell"><span data-zh="满月前后" data-en="Around full moon">满月前后</span><b data-zh="月面全貌与亮星" data-en="The whole lit face">月面全貌与亮星</b><em data-zh="整夜可见但天空发白，适合看月海与行星合月" data-en="Up all night but washes out stars — good for maria and lunar-planet pairs">适合看月海</em></div>
+      <div class="event-local-cell"><span data-zh="下弦月" data-en="Last quarter">下弦月</span><b data-zh="凌晨月面与东半天区" data-en="Moon after midnight, eastern sky">凌晨月面与东半天区</b><em data-zh="后半夜升起，上半夜是观星窗口；凌晨看月面明暗线" data-en="Rises after midnight; the early night is the dark-sky window">上半夜观星</em></div>
+    </div>
+    <p class="event-source" data-zh="经验法则：看月亮选上弦/下弦（明暗线细节最丰富）；看星星选新月前后；想看行星合月，查本站首页与城市页的当夜天象。" data-en="Rule of thumb: for lunar detail pick first/last quarter (the terminator); for stars pick around new moon; for planet-Moon pairs check the home and city pages.">经验法则：看月亮选上弦/下弦（明暗线细节最丰富）；看星星选新月前后；想看行星合月，查本站首页与城市页的当夜天象。</p>
+  </section>
+  <section class="event-panel">
+    <div class="event-panel-head"><h2 data-zh="月出月落的规律" data-en="Moonrise and moonset patterns">月出月落的规律</h2></div>
+    <p data-zh="月亮每天比前一天晚约 50 分钟升起——这是最实用的规律：今天 20:00 月出，明天约 20:50，后天约 21:40。上弦月中午升起、半夜落下；满月日落时升起、日出时落下；下弦月半夜升起、中午落下。农历初一新月与太阳同升同落，所以看不见。因此看月面选上弦/下弦前后（明暗线立体感最强），看星星选新月前后（月亮不在天上）。本页的月出月落按所选城市经纬度实时计算，可直接对照。" data-en="The Moon rises about 50 minutes later each day — the most useful rule of all: if it rises at 20:00 tonight, tomorrow it is around 20:50, the day after 21:40. First quarter rises around noon and sets at midnight; full moon rises at sunset and sets at sunrise; last quarter rises after midnight and sets around noon. At new moon the Moon sits beside the Sun, so it is invisible. Hence: pick first/last quarter for lunar detail (the terminator), new moon for stars (the Moon is out of the sky). This page computes moonrise/set live from the city's coordinates.">月亮每天比前一天晚约 50 分钟升起——这是最实用的规律：今天 20:00 月出，明天约 20:50，后天约 21:40。上弦月中午升起、半夜落下；满月日落时升起、日出时落下；下弦月半夜升起、中午落下。农历初一新月与太阳同升同落，所以看不见。因此看月面选上弦/下弦前后（明暗线立体感最强），看星星选新月前后（月亮不在天上）。本页的月出月落按所选城市经纬度实时计算，可直接对照。</p>
+  </section>
+</main>
+<footer class="nc-foot">
+  <nav class="nc-foot-nav" aria-label="netcn 站点"><a href="https://netcn.org/" data-nc-to="nav" data-zh="导航" data-en="导航">导航</a><a href="https://ask.netcn.org/" data-nc-to="ask" data-zh="科学问答" data-en="科学问答">科学问答</a><a href="https://quiz.netcn.org/" data-nc-to="quiz" data-zh="头脑体操" data-en="头脑体操">头脑体操</a><a href="https://soft.netcn.org/" data-nc-to="soft" data-zh="软件库" data-en="软件库">软件库</a><a href="https://tools.netcn.org/" data-nc-to="tools" data-zh="工具箱" data-en="工具箱">工具箱</a><a href="https://res.netcn.org/" data-nc-to="res" data-zh="素材库" data-en="素材库">素材库</a><a href="https://sky.netcn.org/" data-nc-to="sky" aria-current="page" data-zh="火烧云" data-en="火烧云">火烧云</a><a href="https://game.netcn.org/" data-nc-to="game" data-zh="玩游戏" data-en="玩游戏">玩游戏</a></nav>
+  <span class="nc-foot-note">内容 CC BY 4.0 · 代码 MIT · netcn.org</span>
+  <a class="nc-foot-legal" href="https://netcn.org/disclaimer/">免责声明</a>
+  <span class="nc-foot-site" data-zh="557 城 · 数据仅供参考" data-en="557 cities · for reference">557 城 · 数据仅供参考</span>
+</footer>
+<script type="module" src="/assets/js/moon-page.js?v=1"></script>
+<script>if('serviceWorker' in navigator)window.addEventListener('load',() => navigator.serviceWorker.register('/sw.js').catch(() => void 0))</script>
+</body>
+</html>

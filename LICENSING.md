@@ -1,0 +1,23 @@
+# sky.netcn.org 火烧云 · 许可说明
+
+## 许可分拆（2026-12-17 起）
+
+- **原创内容**（文字、数据、模板、题库、预览图、自绘插画、游戏美术等）：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。可复制、修改、再分发和商业使用，但须署名 `netcn.org`、链接来源页面和 CC BY 4.0 许可，并说明是否修改。
+- **原创源代码**（HTML、CSS、JavaScript 与构建脚本）：[MIT License](https://opensource.org/license/mit)，全文见本目录 `LICENSES/MIT.txt`。
+- **第三方素材与开源组件**：不适用本站内容或代码许可，仍适用其各自原许可，详见下方“第三方组件”及站点内署名页/许可文件。
+- **名称与标识**：`netcn` 名称与标识不随任何许可授予，不得用于背书或暗示关联。
+
+> 历史说明：2026-12-07 之前本站源代码曾按 MIT 发布；2026-12-07 至 2026-12-17 期间发布的副本曾将源代码与内容统一标注为 CC BY 4.0。已发布旧副本仍可按当时许可使用；CC 许可不可撤销，本说明仅适用于自 2026-12-17 起的新版本。
+
+## 本站适用范围
+
+- 站内文字、图表、自绘图形与页面编排：CC BY 4.0。
+- 站点脚本与构建工具：MIT。
+- Leaflet 1.9.4：BSD-2-Clause，版权与许可全文见 `sky/assets/vendor/leaflet/LICENSE`。
+- 地图瓦片与数据服务：Esri、OpenStreetMap、RainViewer、Open-Meteo、MET Norway、BigDataCloud 等，分别适用其各自服务条款、署名要求与隐私政策；本站不缓存或再分发其数据。
+
+## 文件索引
+
+- `LICENSE` 或 `LICENSE.txt`：CC BY 4.0 许可全文（适用于原创内容）。
+- `LICENSES/MIT.txt`：MIT 许可全文（适用于原创源代码）。
+- 全站统一说明：<https://netcn.org/disclaimer/>。
